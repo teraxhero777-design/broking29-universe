@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Broking29 initial"
+git branch -M main
+git remote add origin https://github.com/YourUser/YourRepo.git
+git push -u origin main
